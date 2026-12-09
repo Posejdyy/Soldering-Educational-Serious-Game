@@ -161,7 +161,4 @@ a rysowanie padów, luta, grota i drutu cyny w `ui/SolderRenderer.java`.
 * `BoardSlot.getPadX(i)` / `getPadY(i)` - punkty lutownicze (uwzględniają obrót pola),
 * `PcbBoard.getTraces()` - ścieżki miedzi (np. pod test ciągłości po lutowaniu).
 
-## Testy
 
-`./gradlew testDebugUnitTest` - testy logiki układania i orientacji (`PcbBoardTest`) lutowania (`SolderingJobTest`) i poziomów (`LevelsTest`).
->>>>>>> aaaf052 (Initial Commit)
